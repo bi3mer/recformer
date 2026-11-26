@@ -107,7 +107,7 @@ export class InputManager {
     const k = InputManager.keyStrToKey(event.key);
     InputManager._keys[k] = true;
 
-    if (k == Key.DOWN || k == Key.UP || k == Key.LEFT || k == Key.RIGHT) {
+    if (k == Key.DOWN || k == Key.UP || k == Key.LEFT || k == Key.RIGHT || k == Key.SPACE) {
       event.preventDefault();
     }
 
